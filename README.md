@@ -5,4 +5,4 @@ Installateurs de l'application de bureau de Resauvia, une version par dossier (`
 version, et vérifie l'empreinte de chaque fichier. Pour installer l'application, passez par la page « Télécharger » du
 serveur de votre organisation.
 
-© 2026 Lancelot Moukarzel (Auxentis). Tous droits réservés.
+© 2026 SL Innovations. Tous droits réservés.

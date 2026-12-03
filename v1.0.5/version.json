@@ -1,0 +1,30 @@
+{
+  "version": "1.0.5",
+  "date": "2026-12-03T14:14:31Z",
+  "notes": "",
+  "installateurs": {
+    "windows": "gestion-de-ressources-1.0.5-windows.exe",
+    "windowsMsi": "gestion-de-ressources-1.0.5-windows.msi",
+    "macos": "gestion-de-ressources-1.0.5-macos.dmg",
+    "strategies": "gestion-de-ressources-1.0.5-strategies.zip",
+    "licences": "gestion-de-ressources-1.0.5-licences.txt"
+  },
+  "misesAJour": {
+    "windows-x86_64-nsis": {
+      "fichier": "gestion-de-ressources-1.0.5-windows.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSME4yQm45OXQ2RDRGRmZsY0oyM3RXWnZqeUtVZEMzK3BtcUhOUHhvYm5UbEpzb3hHYlp1R1FHUzJBemxJaXFOWnRzT3JFTVloRjIrelhOZmlxRkM1N1Y1cFV0RU13L2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3MDM5CWZpbGU6UmVzYXV2aWFfMS4wLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC41ClhTV2pPTWV1RlJkNmtGQ3RaVkUrbkJkWnN0bkF5UFpyR0MrL21UdUUxS2R2MGYyZ2hmOW9FOW1uaWR0QlhNZUJjbkQ0WVBwK0F3N0NGVkdZa0Ewb0RRPT0K"
+    },
+    "windows-x86_64-msi": {
+      "fichier": "gestion-de-ressources-1.0.5-windows.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSME4yQm45OXQ2RDJiSzlrSURnZGJWS1dwTjRWT2syRURKYVo4WGRicWxjK3NBS20zUzZVemx4REJEcmJMVHdWU0lSSUxwallxRWRIcmZJZGtDNGNBTW9yVG9RU2kzVWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3MDM5CWZpbGU6UmVzYXV2aWFfMS4wLjVfeDY0X2ZyLUZSLm1zaQl2ZXJzaW9uOjEuMC41CitjQTd1T2hVd3lSbmd5RWdDcHNMVjdvaXBRVlNIQkFldEo4c1FTdlZwakh5T21pdW41UU9FTHBqQUVrL2ZZQXpiR3RPUlZ3WWg5cjhTd014OVRiQ0FRPT0K"
+    },
+    "darwin-aarch64-app": {
+      "fichier": "gestion-de-ressources-1.0.5-macos.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSME4yQm45OXQ2RHdFbFFQRm1MMDdHbGhSdlVGMDIrZ0hqSmIyUVAvT1UwRzlBVlJFckRpR1hnQW8rOVJMVnRhd2NUNmZsREJkdlFMVXBQeFNvVENUQS9SNFhPY2RtZ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2OTI1CWZpbGU6UmVzYXV2aWEuYXBwLnRhci5negl2ZXJzaW9uOjEuMC41CkI2NmkvUGZQVFVMdWNtNjNHdWtsNmlsNXVQaWMvOVpwRkkwREV1UW1zUHJxRUx4VWtUQlpkQytZU2VOSXd3VkY2SkdZVy9FVFZCSjdaMm9ZMHR0Q0NBPT0K"
+    },
+    "darwin-x86_64-app": {
+      "fichier": "gestion-de-ressources-1.0.5-macos.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSME4yQm45OXQ2RHdFbFFQRm1MMDdHbGhSdlVGMDIrZ0hqSmIyUVAvT1UwRzlBVlJFckRpR1hnQW8rOVJMVnRhd2NUNmZsREJkdlFMVXBQeFNvVENUQS9SNFhPY2RtZ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2OTI1CWZpbGU6UmVzYXV2aWEuYXBwLnRhci5negl2ZXJzaW9uOjEuMC41CkI2NmkvUGZQVFVMdWNtNjNHdWtsNmlsNXVQaWMvOVpwRkkwREV1UW1zUHJxRUx4VWtUQlpkQytZU2VOSXd3VkY2SkdZVy9FVFZCSjdaMm9ZMHR0Q0NBPT0K"
+    }
+  }
+}
